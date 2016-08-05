@@ -1,4 +1,4 @@
-# Auth Complete
+# Authorization Complete
 
 Please return to the app.
 
